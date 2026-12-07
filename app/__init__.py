@@ -17,6 +17,8 @@ db_dic = {
     "db_name":"db_hotel"
 }
 
+
+
 # Check if RDS variables exist before building the PostgreSQL URL
 if db_dic.get('db_password') and db_dic.get('db_host'):
     db_url = (
@@ -24,7 +26,7 @@ if db_dic.get('db_password') and db_dic.get('db_host'):
         f"@{db_dic['db_host']}:{db_dic.get('db_port', '5432')}/{db_dic['db_name']}"
     )
 else:
-    db_url = "sqlite:///travelodge.db"
+    db_url = "sqlite:///hotel.db"
 
 application.config['SQLALCHEMY_DATABASE_URI'] = db_url
 
