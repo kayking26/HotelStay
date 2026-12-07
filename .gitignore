@@ -1,0 +1,11 @@
+# ignore virt folder
+virt/
+
+# Other common ignores
+__pycache__/
+*.pyc
+.env
+# Elastic Beanstalk Files
+.elasticbeanstalk/*
+!.elasticbeanstalk/*.cfg.yml
+!.elasticbeanstalk/*.global.yml
